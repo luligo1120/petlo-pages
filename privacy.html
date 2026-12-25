@@ -45,15 +45,17 @@
         <h3>设备上的数据</h3>
         <p>宠物档案、偏好、回忆和专注记录保存在设备上。Petlo 通过 iOS 共享容器向小组件提供显示所需的宠物信息。桌面小组件、锁屏实时活动和本地通知可能被旁人看见，您可以在系统设置中调整显示方式。</p>
         <h3>散步、定位与地图</h3>
-        <p>您授权定位并开始记录散步路线后，Petlo 会记录位置、时间和路线。锁屏后记录可继续，结束散步即可停止。路线默认存储在本机。加载在线地图时，CARTO 的地图服务会收到 IP 地址和地图瓦片编号，后者可能反映您查看的大致区域。</p>
+        <p>您授权定位并开始记录散步路线后，Petlo 会记录位置、时间和路线。锁屏后记录可继续，结束散步即可停止。路线默认存储在本机。</p>
+        <p>在线地图由 CARTO 提供。加载地图时，CARTO 会收到您的 IP 地址、地图瓦片编号和缩放级别。这些请求可能反映您查看的区域。根据 <a href="https://www.carto.com/legal/basemap-terms/">CARTO 底图条款第 10 节</a>，CARTO 在写入日志前截短 IP 地址，将请求日志在美国保存 30 天，用于运行和保护地图服务，包括限制访问频率和防止滥用。</p>
         <h3>Apple 健康</h3>
         <p>连接 Apple 健康时，Petlo 会请求读取体能训练与运动路线的权限，并请求写入步行训练、距离及路线。同步时可写入散步时间、距离、路线和宠物名称等信息。您可以在“健康”中管理权限和删除已同步记录。健康数据不用于广告或营销。</p>
         <h3>麦克风、音乐和照片</h3>
-        <p>语音口令识别使用麦克风，在设备上处理声音，不上传或保存原始录音。授权 Apple Music 后，Petlo 可读取歌单并播放音乐。保存分享卡时只申请向相册添加图片的权限。</p>
-        <h3>树洞对话和可选模型</h3>
-        <p>模型关闭时，树洞使用离线回复。如果您配置并启用了本地或远程模型服务，树洞会把您发送的消息提交到指定地址。即使选择本地模式，服务也可能运行在另一台设备。请求含消息文字、请求标识和宠物名称、种类。服务模式还可能包含性格描述、喜好和界面语言。请仅使用可信服务，避免输入敏感信息。服务提供方决定其留存和删除方式。您可在“设置 → 大模型与对话”中选择“关闭”，停止后续发送。</p>
+        <p>语音口令识别使用麦克风，在设备上处理声音，不上传或保存原始录音。授权 Apple Music 后，Petlo 可读取歌单并播放音乐。设置头像时，Petlo 只接收您通过系统选择器选中的照片。保存分享卡时只申请向相册添加图片的权限。</p>
+        <h3>本机互动与隐私</h3>
+        <p>本版本不提供 AI 树洞或外部模型连接。宠物互动在设备上处理。Petlo 没有用于存储用户档案、宠物信息或散步轨迹的自建服务器，也未接入广告、用户行为分析或跨应用追踪服务。</p>
         <h3>分享、导出与支持</h3>
-        <p>分享卡、GPX 文件和备份可能包含位置、时间或个人资料。分享前请检查内容和位置遮盖选项。开启崩溃报告后，Petlo 在本机记录运行状态以帮助排查异常退出。您主动发送支持邮件时，开发者会收到您的邮箱、邮件正文和所附日志，用于处理问题。访问本网站时，托管方 GitHub Pages 会记录访问者的 IP 地址。</p>
+        <p>分享卡、GPX 文件和备份可能包含位置、时间或个人资料。原图可显示路线起终点。即使模糊了首尾，GPX 文件仍含地理坐标。请在分享前核对内容。</p>
+        <p>开启崩溃报告后，Petlo 在本机记录运行状态。反馈邮件只预填主题，不自动附上日志。您发送邮件后，开发者会收到您的邮箱地址、正文和您选择附加的资料。这些资料仅用于处理反馈，不用于营销或用户画像。访问本网站时，托管方 GitHub Pages 会记录访问者的 IP 地址。</p>
         <h3>保留、删除与撤回授权</h3>
         <p>本机存档保留到您删除或覆盖为止。要清除应用内的存档、备份、轨迹和日志，请在“设置 → 数据与存档”选择“删除全部本地数据”。“恢复默认设置”只重置偏好。导出的副本、已分享内容、健康记录和外部服务上的数据须分别管理。您可在 iOS 设置中撤回权限。如需查询或删除曾发给开发者的资料，请联系下方邮箱。</p>
         <p><a href="mailto:theresamorrisd696@gmail.com">theresamorrisd696@gmail.com</a></p>
@@ -64,15 +66,17 @@
         <h3>Data on your device</h3>
         <p>Pet profiles, preferences, memories and focus records are stored on your device. Petlo shares display data with its widgets through an iOS shared container. Widgets, Lock Screen Live Activities and local notifications may be visible to others. Adjust visibility in system settings.</p>
         <h3>Walks, location and maps</h3>
-        <p>When you grant permission and start a GPS walk, Petlo records locations, times and your route. Tracking can continue while the screen is locked and stops when you end the walk. Routes are stored locally by default. When you load online maps, CARTO receives your IP address and tile identifiers that may reveal the approximate area in view.</p>
+        <p>When you grant permission and start a GPS walk, Petlo records locations, times and your route. Tracking can continue while the screen is locked and stops when you end the walk. Routes are stored locally by default.</p>
+        <p>When you load an online map, CARTO receives your IP address, the requested map tile IDs and the zoom level. These requests may reveal the area you are viewing. Under <a href="https://www.carto.com/legal/basemap-terms/">section 10 of its Basemaps Terms</a>, CARTO truncates IP addresses before storing request logs in the United States for 30 days. It uses these logs to operate and protect the map service, including limiting requests and preventing abuse.</p>
         <h3>Apple Health</h3>
         <p>When you connect Apple Health, Petlo requests permission to read workouts and routes and write walking workouts, distance and routes. A synced workout may include times, distance, a route and your pet’s name. You can manage access and delete synced records in Health. Health data is never used for advertising or marketing.</p>
         <h3>Microphone, music and photos</h3>
-        <p>Voice commands are processed on your device. Petlo does not upload or keep raw recordings. With your permission, Petlo reads playlists and plays music through Apple Music. Saving a share card requests add-only access to Photos.</p>
-        <h3>Private chat and optional models</h3>
-        <p>Chat replies work offline when models are off. If you select local or service mode, configure an endpoint and send a message, the request goes to that endpoint. Even a local endpoint may run on another device. Requests include message text, a request ID, pet name and species. Service mode may also send personality, preferences and interface language. Choose a trusted provider, avoid sensitive information and check its retention and deletion policy. Select Off under Settings → AI &amp; models to stop future requests.</p>
+        <p>Voice commands are processed on your device. Petlo does not upload or keep raw recordings. With your permission, Petlo reads playlists and plays music through Apple Music. For avatars, Petlo receives only the image you select in the system picker. Saving a share card requests add-only access to Photos.</p>
+        <h3>On-device interactions and privacy</h3>
+        <p>This version does not offer AI chat or connections to external models. Pet interactions run on your device. Petlo does not operate a server for user profiles, pet data or walking routes. It does not integrate advertising, behavioral analytics or cross-app tracking services.</p>
         <h3>Sharing, exports and support</h3>
-        <p>Share cards, GPX files and backups can contain locations, times or personal details. Review the contents and masking options before sharing. Optional crash reporting stores local session information to diagnose unexpected exits. If you email support, the developer receives your address, message and any logs you attach to help resolve the issue. GitHub Pages, which hosts this site, logs visitors’ IP addresses.</p>
+        <p>Share cards, GPX files and backups may contain locations, times or personal details. An unmasked card can show route endpoints. GPX files still contain coordinates even after you obscure the endpoints. Review files before sharing.</p>
+        <p>Optional crash reporting stores session information on your device. Support emails start with a subject line only. Logs are never attached automatically. If you send an email, the developer receives your email address, message and any materials you include. These are used only to handle your feedback and never for marketing or profiling. GitHub Pages, which hosts this site, logs visitors’ IP addresses.</p>
         <h3>Retention, deletion and permissions</h3>
         <p>Local saves remain until deleted or overwritten. Choose Settings → Data &amp; Storage → Delete All Local Data to remove in-app saves, backups, tracks and logs. Resetting preferences leaves these records intact. Manage exports, shared copies, Health records and data held by outside services separately. You can revoke permissions in iOS Settings. To access or request deletion of information you sent to the developer, email the address below.</p>
         <p><a href="mailto:theresamorrisd696@gmail.com">theresamorrisd696@gmail.com</a></p>
